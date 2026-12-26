@@ -129,3 +129,6 @@ GENERAL -> General Writer Agent
 - Bengali GENERAL demonstration
 - README documentation
 - Demo video
+
+##Author
+Md.Raduan Hasan
